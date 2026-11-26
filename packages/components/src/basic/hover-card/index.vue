@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { HoverCardContentProps } from 'reka-ui'
 import type { HTMLAttributes } from 'vue'
-import { cn } from '#utils'
+import { cn } from 'cn'
 import {
   HoverCard,
   HoverCardContent,

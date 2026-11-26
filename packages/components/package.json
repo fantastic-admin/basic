@@ -2,9 +2,6 @@
   "name": "@fantastic-admin/components",
   "type": "module",
   "version": "0.0.0",
-  "imports": {
-    "#utils": "./src/utils.ts"
-  },
   "exports": {
     ".": "./src/index.ts",
     "./examples": "./src/examples.ts",
@@ -32,11 +29,10 @@
     "@tanstack/vue-table": "catalog:",
     "axios": "catalog:",
     "class-variance-authority": "catalog:",
-    "clsx": "catalog:",
+    "cn": "catalog:",
     "es-toolkit": "catalog:",
     "filesize": "catalog:",
     "reka-ui": "catalog:",
-    "tailwind-merge": "catalog:",
     "vee-validate": "catalog:",
     "vue-input-otp": "catalog:",
     "vue-sonner": "catalog:"

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { SubMenuItemProps } from './types'
-import { cn } from '@/utils'
+import { cn } from 'cn'
 import { rootMenuInjectionKey } from './types'
 
 defineOptions({

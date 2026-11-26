@@ -8,10 +8,10 @@ import type { FormLabelPlacement } from './context'
 </script>
 
 <script setup lang="ts" generic="TValue = unknown">
+import { cn } from 'cn'
 import { useId } from 'reka-ui'
 import { useField } from 'vee-validate'
 import { cloneVNode, Comment, computed, defineComponent, Fragment, h, inject, isVNode, onBeforeUnmount, onMounted, provide, toRef, useTemplateRef, watch } from 'vue'
-import { cn } from '#utils'
 import { FORM_LAYOUT_INJECTION_KEY } from './context'
 import FormControl from './form/FormControl.vue'
 import FormDescription from './form/FormDescription.vue'
@@ -169,12 +169,16 @@ function resolveSize(size?: string | number) {
     return '96px'
   }
 
-  return typeof size === 'number' ? `${size}px` : size
+  return typeof size === 'number'
+    ? `${size}px`
+    : size
 }
 
 function normalizeSlotNodes(nodes: VNodeChild): VNode[] {
   const result: VNode[] = []
-  const source = Array.isArray(nodes) ? nodes : [nodes]
+  const source = Array.isArray(nodes)
+    ? nodes
+    : [nodes]
 
   source.forEach((node) => {
     if (Array.isArray(node)) {

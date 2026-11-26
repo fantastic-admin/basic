@@ -1,7 +1,7 @@
 <script setup lang="ts" generic="T extends string | number">
 import type { HTMLAttributes, VNode } from 'vue'
+import { cn } from 'cn'
 import { omit } from 'es-toolkit'
-import { cn } from '#utils'
 import { InputGroup, InputGroupAddon } from './input-group'
 import { Textarea } from './textarea'
 

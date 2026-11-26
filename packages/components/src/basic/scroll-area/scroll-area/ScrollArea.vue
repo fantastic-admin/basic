@@ -2,13 +2,13 @@
 import type { ScrollAreaRootProps } from 'reka-ui'
 import type { HTMLAttributes } from 'vue'
 import { reactiveOmit, useResizeObserver } from '@vueuse/core'
+import { cn } from 'cn'
 import {
   ScrollAreaCorner,
   ScrollAreaRoot,
   ScrollAreaViewport,
 } from 'reka-ui'
 import { computed, ref, useTemplateRef } from 'vue'
-import { cn } from '#utils'
 import ScrollBar from './ScrollBar.vue'
 
 const props = defineProps<ScrollAreaRootProps & {
@@ -38,7 +38,9 @@ function checkCanScroll() {
 useResizeObserver(computed(() => {
   const el = viewportRef.value?.$el ?? viewportRef.value
   // 同时观察 viewport 和其内容子元素，以便内容尺寸变化时也能触发
-  return el ? [el, el.firstElementChild].filter(Boolean) : []
+  return el
+    ? [el, el.firstElementChild].filter(Boolean)
+    : []
 }), checkCanScroll)
 
 defineExpose({

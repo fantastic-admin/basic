@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { MenuInjection, MenuProps } from './types'
-import { cn } from '@/utils'
+import { cn } from 'cn'
 import Item from './item.vue'
 import SubMenu from './sub.vue'
 import { rootMenuInjectionKey } from './types'

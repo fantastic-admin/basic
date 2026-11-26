@@ -19,10 +19,10 @@ import type { FormLabelPlacement } from './context'
 </script>
 
 <script setup lang="ts" generic="TValues extends GenericObject = GenericObject, TOutput extends GenericObject = TValues">
+import { cn } from 'cn'
 import { cloneDeep, isEqual, isPlainObject } from 'es-toolkit'
 import { useForm } from 'vee-validate'
 import { computed, nextTick, provide, toRaw, toRef, watch } from 'vue'
-import { cn } from '#utils'
 import { FORM_LAYOUT_INJECTION_KEY } from './context'
 
 export interface FormProps<

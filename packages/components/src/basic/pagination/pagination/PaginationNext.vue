@@ -4,8 +4,8 @@ import type { HTMLAttributes } from 'vue'
 import type { ButtonVariants } from '../../button/button'
 import { ChevronRightIcon } from '@lucide/vue'
 import { reactiveOmit } from '@vueuse/core'
+import { cn } from 'cn'
 import { PaginationNext, useForwardProps } from 'reka-ui'
-import { cn } from '#utils'
 import { buttonVariants } from '../../button/button'
 
 const props = withDefaults(defineProps<PaginationNextProps & {

@@ -3,8 +3,8 @@ import type { PaginationListItemProps } from 'reka-ui'
 import type { HTMLAttributes } from 'vue'
 import type { ButtonVariants } from '../../button/button'
 import { reactiveOmit } from '@vueuse/core'
+import { cn } from 'cn'
 import { PaginationListItem } from 'reka-ui'
-import { cn } from '#utils'
 import { buttonVariants } from '../../button/button'
 
 const props = withDefaults(defineProps<PaginationListItemProps & {

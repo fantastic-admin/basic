@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { SubMenuProps } from './types'
 import { useTimeoutFn } from '@vueuse/core'
-import { cn } from '@/utils'
+import { cn } from 'cn'
 import Item from './item.vue'
 import { rootMenuInjectionKey } from './types'
 
@@ -180,7 +180,9 @@ function handleMouseenter() {
       })
     }
     else {
-      const path = props.menu.children ? rootMenu.subMenus[index].indexPath.at(-1)! : rootMenu.items[index].indexPath.at(-1)!
+      const path = props.menu.children
+        ? rootMenu.subMenus[index].indexPath.at(-1)!
+        : rootMenu.items[index].indexPath.at(-1)!
       rootMenu.openMenu(path, rootMenu.subMenus[path].indexPath)
     }
   }, 300))

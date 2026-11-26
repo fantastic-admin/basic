@@ -2,8 +2,8 @@
 import type { AcceptableValue, Direction } from 'reka-ui'
 import type { HTMLAttributes } from 'vue'
 import { useTextDirection } from '@vueuse/core'
+import { cn } from 'cn'
 import { computed, useId, watch } from 'vue'
-import { cn } from '#utils'
 import { Label } from '../label/label'
 import { Checkbox } from './checkbox'
 
@@ -52,7 +52,9 @@ const documentDir = useTextDirection({
   observe: true,
 })
 
-const dir = computed<Direction>(() => props.dir ?? (documentDir.value === 'rtl' ? 'rtl' : 'ltr'))
+const dir = computed<Direction>(() => props.dir ?? (documentDir.value === 'rtl'
+  ? 'rtl'
+  : 'ltr'))
 const baseId = useId()
 const checkedCount = computed(() => value.value.length)
 

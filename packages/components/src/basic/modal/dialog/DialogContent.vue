@@ -3,6 +3,7 @@ import type { DialogContentEmits, DialogContentProps } from 'reka-ui'
 import type { ComponentPublicInstance, HTMLAttributes } from 'vue'
 import { Maximize, Minimize, X } from '@lucide/vue'
 import { reactiveOmit, useScrollLock } from '@vueuse/core'
+import { cn } from 'cn'
 import {
   DialogClose,
   DialogContent,
@@ -10,7 +11,6 @@ import {
   useForwardPropsEmits,
 } from 'reka-ui'
 import { computed, useTemplateRef, watch } from 'vue'
-import { cn } from '#utils'
 import DialogOverlay from './DialogOverlay.vue'
 
 defineOptions({

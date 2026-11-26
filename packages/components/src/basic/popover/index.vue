@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type { PopoverContentProps } from 'reka-ui'
 import type { HTMLAttributes } from 'vue'
-import { cn } from '#utils'
+import { cn } from 'cn'
 import {
   Popover,
   PopoverContent,

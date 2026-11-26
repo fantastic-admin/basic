@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import type { HTMLAttributes, ShallowRef } from 'vue'
 import { useElementSize, useTextDirection } from '@vueuse/core'
+import { cn } from 'cn'
 import { onMounted, useTemplateRef, watch } from 'vue'
-import { cn } from '#utils'
 import { ScrollArea as ScrollAreaRoot, ScrollBar } from './scroll-area'
 
 defineOptions({

@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import { useElementSize, useScroll } from '@vueuse/core'
+import { cn } from 'cn'
 import { useHotkeyBindings } from '@/hotkeys'
 import { useSlots } from '@/slots'
-import { cn } from '@/utils'
 import eventBus from '@/utils/eventBus'
 import AppSetting from './components/AppSetting/index.vue'
 import FloatingSidebarMenuButton from './components/FloatingSidebarMenuButton/index.vue'
